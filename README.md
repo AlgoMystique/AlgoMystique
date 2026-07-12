@@ -11,29 +11,15 @@ Nice to see you here, and welcome to my GitHub profile! <br />My name is <b>Saba
 
 ## 🚀 About Me
 
-I am a Software Engineer and Master of ICT Research Candidate focused on achieving academic excellence to drive real-world innovation. I specialize in building production-ready applications, with a specific mission to develop revolutionary HealthTech using Artificial Intelligence.
+I’m a Full-Stack AI & Software Engineer with 3 years of dedicated full-stack development experience alongside a decade of professional coordination and leadership roles across Sydney. Currently, I serve as the Lead Developer at Wildflower Tech Lab, where we architect autonomous agentic solutions to solve complex operational and system challenges.
 
-💡 **What drives me:**
+My technical focus centers on cutting-edge AI engineering—designing advanced RAG pipelines, implementing the Model Context Protocol (MCP) for secure tool communication, and deploying multi-agent frameworks from the ground up.
 
--**"Always Day 1" Mindset:** I approach every complex algorithm and research challenge with humility, curiosity, and a relentless drive for results.
+I complement this hands-on engineering execution with high-level technical depth, currently completing a Master of Research in AI alongside my Bachelor of IT. Thanks to my extensive leadership background, I excel at establishing engineering standards, managing stakeholder expectations, and bridging the gap between deep algorithmic execution and strategic system design.
 
--**Innovation through Research:** leverage my ICT research to architect smarter, more efficient systems that solve high-stakes problems.
+ Outside of coding, I love attending networking events, participating in tech labs, and engaging in self-paced learning as I'm always discovering new technology.
 
--**Candid & Clear:** I value straightforward communication and collaborative teamwork to turn a visionary idea into a functional product.
-
--**Technical Rigor:** I am a constant learner, currently deep-diving into Data Structures & Algorithms to ensure my code is optimized for global scale.
-
-## 🌱 Currently Learning
-
--**Advanced Frontend Engineering:** Specialized in React, TypeScript, and JavaScript.
-
--**AI & Data Innovation:** Researching AI applications that provide intuitive, user-centered solutions in healthcare.
-
--**Scalable Architectures:** Ensuring research findings can be translated into robust, production-ready code.
-
-## 🧠 Always Building
-
-I’m currently architecting projects that merge ICT research with clean UI/UX. I believe in building software that is technically sophisticated, research-backed, and centered entirely around the user experience.
+If you’re looking for a disciplined, high-impact engineer to scale your AI systems or cloud infrastructure, I’d love to connect!
 
 ## My Current Tech Stack
 
@@ -67,11 +53,7 @@ I’m currently architecting projects that merge ICT research with clean UI/UX. 
 
 ## 📬 Let's Connect
 
-Whether you're here to explore code, collaborate, or just say hello — I'm always open to connecting and learning from others in tech.
-
-📫 Reach out on <a href="" target="_blank">![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)
-
 🌐 Checkout my Portfolio here <a href="" target="_blank">![Portfolio](https://img.shields.io/badge/My-Portfolio-8A2BE2)
 
-_Thanks for stopping by! Let's build something amazing._ ✨
+_Thanks for stopping by! ✨
 
