@@ -15,7 +15,7 @@ I’m a Full-Stack AI & Software Engineer with 3 years of dedicated full-stack d
 
 My technical focus centers on cutting-edge AI engineering—designing advanced RAG pipelines, implementing the Model Context Protocol (MCP) for secure tool communication, and deploying multi-agent frameworks from the ground up.
 
-I complement this hands-on engineering execution with high-level technical depth, currently completing a Master of Research in AI alongside my Bachelor of IT. Thanks to my extensive leadership background, I excel at establishing engineering standards, managing stakeholder expectations, and bridging the gap between deep algorithmic execution and strategic system design.
+I complement this hands-on engineering execution with high-level technical depth, Currently pursuing a Master of Research in Artificial Intelligence, specialising in LLMs, machine learning, multi-agent communication, and scaling enterprise AI systems or in other words, having a lot of fun building intelligent systems from scratch, teaching them to talk to each other, and helping businesses scale them. Thanks to my extensive leadership background, I excel at establishing engineering standards, managing stakeholder expectations, and bridging the gap between deep algorithmic execution and strategic system design.
 
  Outside of coding, I love attending networking events, participating in tech labs, and engaging in self-paced learning as I'm always discovering new technology.
 
