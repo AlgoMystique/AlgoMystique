@@ -24,7 +24,7 @@ If you’re looking for a disciplined, high-impact engineer to scale your AI sys
 
 ## 📬 Let's Connect
 
-🌐 Checkout my Portfolio here <a href="" target="_blank">![Portfolio](https://portfolio-sababa.vercel.app)
+🌐 Checkout my Portfolio here [Portfolio](https://portfolio-sababa.vercel.app)
 
 Thanks for stopping by! ✨
 
