@@ -1,12 +1,35 @@
-## Hi there 👋
 
-<div align="center">
+# Sababa | ML Researcher
 
-Nice to see you here, and welcome to my GitHub profile! <br />My name is <b>Sababa</b> and I love coding. <br />
+Machine Learning Researcher · Master of Research · CTO at Studio Crew Labs
 
-<img src="https://i.giphy.com/media/IDjrgUoFMGyKqy7Rn7/giphy.webp" alt="frog" width="50px">
+## Research Interests
 
-</div>
+- LLM inference-time optimisation
+- Post-training and in-context learning
+- Supervisory intelligence architectures
+- Intent-aware contextual retrieval
+- Persistent world-state memory
+- Comparative evaluation of open-weight and frontier models
+- Spatial awareness and temporal consistency in video generation
 
+## Current Research
+
+Investigating how external supervisory intelligence architectures influence the performance, reliability and contextual understanding of large language models without modifying underlying model weights.
+
+## Research & Development
+
+At Studio Crew Labs, I develop intelligent agents for the creative industries, exploring practical applications of contextual intelligence, inference orchestration and agentic architectures.
+
+## Research Roadmap
+
+- Comparative LLM performance evaluation
+- Inference-time supervisory intelligence
+- Context engineering and retrieval optimisation
+- Multimodal intelligence and cinematic world-state consistency
+
+## Research Outputs
+
+Experiments, technical reports, evaluation frameworks and research implementations will be documented here as my research progresses.
 
 
