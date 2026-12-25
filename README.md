@@ -1,8 +1,6 @@
 
 # Sababa | ML Researcher
 
-Machine Learning Researcher · Master of Research · CTO at Studio Crew Labs
-
 ## Research Interests
 
 - LLM inference-time optimisation
