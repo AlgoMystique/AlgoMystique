@@ -1,5 +1,6 @@
+## Developer turned ML Researcher
 
-# Sababa | ML Researcher
+Exploring machine intelligence through independent research, experimentation and open-source development.
 
 ## Research Interests
 
@@ -17,17 +18,12 @@ Investigating how external supervisory intelligence architectures influence the 
 
 ## Research & Development
 
-At Studio Crew Labs, I develop intelligent agents for the creative industries, exploring practical applications of contextual intelligence, inference orchestration and agentic architectures.
+Exploring agentic systems, contextual intelligence, inference orchestration and generative AI through experimental implementations and open-source projects.
 
 ## Research Roadmap
 
 - Comparative LLM performance evaluation
-- Inference-time supervisory intelligence
-- Context engineering and retrieval optimisation
-- Multimodal intelligence and cinematic world-state consistency
-
-## Research Outputs
-
-Experiments, technical reports, evaluation frameworks and research implementations will be documented here as my research progresses.
-
-
+- Agentic reasoning and memory architectures
+- Inference-time intelligence and optimisation
+- 3D spatial understanding and world modelling
+- Temporal consistency in generative video
